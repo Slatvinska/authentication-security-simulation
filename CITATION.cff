@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the associated research article."
+title: "Authentication Security Simulation"
+version: 1.0.0
+authors:
+  - family-names: "Slatvinska"
+    given-names: "Valeriia"
+repository-code: "https://github.com/Slatvinska/authentication-security-simulation"
+type: software

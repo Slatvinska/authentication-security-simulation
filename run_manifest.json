@@ -1,0 +1,23 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "random_seed": 20261205,
+  "simulations_per_scenario": 100000,
+  "sensitivity_simulations": 20000,
+  "time_budget_simulations": 20000,
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+  ],
+  "scenario_seed": "seed + scenario_index",
+  "q_sensitivity_seed": "seed + 10000 + q_index*100 + scenario_index",
+  "mfa_sensitivity_seed": "seed + 20000 + bypass_index*100 + scenario_index",
+  "detection_sensitivity_seed": "seed + 30000 + parameter_index*100 + value_index",
+  "time_budget_seed": "seed + 100000 + horizon_index*100 + scenario_index"
+}
