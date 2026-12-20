@@ -5,5 +5,7 @@ version: 1.0.0
 authors:
   - family-names: "Slatvinska"
     given-names: "Valeriia"
+    family-names: "Sokolov"
+    given-names: "Artem"
 repository-code: "https://github.com/Slatvinska/authentication-security-simulation"
 type: software
